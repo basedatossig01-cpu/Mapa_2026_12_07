@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document id="root_doc">
+    <Schema id="Distrito_DR.schema">
+      <SimpleField name="Cédula" type="double"/>
+      <SimpleField name="cedula" type="string"/>
+      <SimpleField name="Cédula_1" type="double"/>
+      <SimpleField name="N_" type="double"/>
+      <SimpleField name="Nombres_y_" type="string"/>
+      <SimpleField name="Sexo" type="string"/>
+      <SimpleField name="Cambio_de_" type="string"/>
+      <SimpleField name="Titular_se" type="string"/>
+      <SimpleField name="Cédula_Ti" type="string"/>
+      <SimpleField name="Situación" type="string"/>
+      <SimpleField name="Comunidad" type="string"/>
+      <SimpleField name="Modelo_imp" type="string"/>
+      <SimpleField name="Departamen" type="string"/>
+      <SimpleField name="Distrito" type="string"/>
+      <SimpleField name="Localidad" type="string"/>
+      <SimpleField name="Teléfono" type="string"/>
+      <SimpleField name="Vivienda_L" type="double"/>
+      <SimpleField name="Vivienda_1" type="double"/>
+      <SimpleField name="Superficie" type="double"/>
+      <SimpleField name="Situaci_1" type="string"/>
+      <SimpleField name="Plantado" type="string"/>
+      <SimpleField name="Parcela_La" type="double"/>
+      <SimpleField name="Parcela_Lo" type="double"/>
+      <SimpleField name="Grupo_Impl" type="string"/>
+      <SimpleField name="Grupo_de_P" type="string"/>
+      <SimpleField name="Jornales" type="double"/>
+      <SimpleField name="Monto" type="double"/>
+      <SimpleField name="ETAPA_FAO" type="string"/>
+      <SimpleField name="Estado_del" type="string"/>
+      <SimpleField name="Empresa" type="string"/>
+      <SimpleField name="Lote" type="string"/>
+      <SimpleField name="Cantidad_d" type="string"/>
+      <SimpleField name="Monitorear" type="string"/>
+      <SimpleField name="Fecha_de_M" type="string"/>
+      <SimpleField name="F__de_pren" type="string"/>
+      <SimpleField name="Estado_FAO" type="string"/>
+      <SimpleField name="Etapa_de_i" type="string"/>
+      <SimpleField name="Fecha_visi" type="string"/>
+      <SimpleField name="Etapa_impl" type="string"/>
+      <SimpleField name="Cumple_sup" type="string"/>
+      <SimpleField name="Estado_mon" type="string"/>
+      <SimpleField name="Situaci_12" type="string"/>
+      <SimpleField name="Observaci" type="string"/>
+      <SimpleField name="Dias_trans" type="double"/>
+      <SimpleField name="Prioridad" type="string"/>
+      <SimpleField name="OBJECTID_1" type="int"/>
+    </Schema>
+    <Document id="Distrito_DR">
+      <name>Distrito_DR</name>
+      <Placemark id="Distrito_DR.1">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">4515457.00000000000</SimpleData>
+            <SimpleData name="cedula">4515457</SimpleData>
+            <SimpleData name="Cédula_1">4515457.00000000000</SimpleData>
+            <SimpleData name="N_">38.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">SILVERIO  MARTINEZ VILLALBA</SimpleData>
+            <SimpleData name="Sexo">Hombre</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG SAN JUAN YHOVY - CHEIRO ARA POTY</SimpleData>
+            <SimpleData name="Teléfono">0</SimpleData>
+            <SimpleData name="Vivienda_L">-25.49868990000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.65511670000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Pol?gono</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.49403582000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.66276567000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P1-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/12/03</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">3.38592592593</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">38</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.6624220849105,-25.4936441104712,0
+                -55.6623550811285,-25.4936586019941,0
+                -55.6623176387535,-25.4936666988916,0
+                -55.662305463763,-25.4936693326268,0
+                -55.6623025319531,-25.4936699668005,0
+                -55.662414107961,-25.4943849678335,0
+                -55.6624141135695,-25.4943850003888,0
+                -55.6624133082124,-25.4943850490221,0
+                -55.662411945376,-25.4943851313949,0
+                -55.6624095123741,-25.4943852789463,0
+                -55.6624110623152,-25.494394263324,0
+                -55.6624110960461,-25.4943944514334,0
+                -55.6624111942346,-25.4943950175399,0
+                -55.6624298019321,-25.4945027913222,0
+                -55.6624308059325,-25.494508611498,0
+                -55.6624366309179,-25.4945084100136,0
+                -55.6625131417361,-25.4945057825148,0
+                -55.6632024048328,-25.4944821103992,0
+                -55.6630991154273,-25.493599427845,0
+                -55.6630980512117,-25.4935903269129,0
+                -55.6630875056263,-25.4935002105299,0
+                -55.6630842138393,-25.4935009217953,0
+                -55.6624220849105,-25.4936441104712,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Distrito_DR.2">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">4387868.00000000000</SimpleData>
+            <SimpleData name="cedula">4387868</SimpleData>
+            <SimpleData name="Cédula_1">4387868.00000000000</SimpleData>
+            <SimpleData name="N_">187.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">JUANA LOPEZ ESCOBAR</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 2</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG MBARIGUI 14</SimpleData>
+            <SimpleData name="Teléfono">0973500835</SimpleData>
+            <SimpleData name="Vivienda_L">-25.48757270000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.58019840000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Pol?gono</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.48714213000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.58064450000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P1-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/12/05</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">1.49601851852</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">187</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.5799933992023,-25.4870886988167,0
+                -55.5798925999732,-25.4872452996355,0
+                -55.580015500212,-25.4873743996866,0
+                -55.5800592001084,-25.4874380997732,0
+                -55.5801574005043,-25.487398700115,0
+                -55.5803063002002,-25.4873179989206,0
+                -55.5803979999765,-25.4871497998935,0
+                -55.5805224000386,-25.4872014005183,0
+                -55.5806437006001,-25.4873149000747,0
+                -55.5805750995886,-25.4874021986804,0
+                -55.5804957009273,-25.487533399724,0
+                -55.580561999644,-25.487623798777,0
+                -55.5811441004417,-25.4874800000828,0
+                -55.5812557994097,-25.4874195000799,0
+                -55.5812816999114,-25.4872775000905,0
+                -55.5811500001317,-25.4871049996449,0
+                -55.5810507002253,-25.4869465985279,0
+                -55.5809345998005,-25.4867867987674,0
+                -55.5807922003512,-25.4866912999491,0
+                -55.5806108011309,-25.4866837002938,0
+                -55.5804553010539,-25.4866849997094,0
+                -55.5803281000914,-25.4868411006577,0
+                -55.5801733994044,-25.4869566996033,0
+                -55.5799933992023,-25.4870886988167,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Distrito_DR.3">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">6783050.00000000000</SimpleData>
+            <SimpleData name="cedula">6783050</SimpleData>
+            <SimpleData name="Cédula_1">6783050.00000000000</SimpleData>
+            <SimpleData name="N_">186.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">AMADA CABRERA PENAYO</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 4</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG MBARIGUI 14</SimpleData>
+            <SimpleData name="Teléfono">ND</SimpleData>
+            <SimpleData name="Vivienda_L">-25.48916410000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.58046590000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Pol?gono</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.49042551000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.57808837000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P1-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/12/05</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">1.45259259259</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">186</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.5774500002838,-25.4904016994671,0
+                -55.5777414997597,-25.4908894001264,0
+                -55.578616700053,-25.4905717007029,0
+                -55.5785100010787,-25.489903299757,0
+                -55.5774500002838,-25.4904016994671,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Distrito_DR.4">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">4156397.00000000000</SimpleData>
+            <SimpleData name="cedula">4156397</SimpleData>
+            <SimpleData name="Cédula_1">4156397.00000000000</SimpleData>
+            <SimpleData name="N_">19.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">ELEUTERIA FERNANDEZ FLORES</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 4</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG SAN JUAN YHOVY - CHEIRO ARA POTY</SimpleData>
+            <SimpleData name="Teléfono">0971370717</SimpleData>
+            <SimpleData name="Vivienda_L">-25.50158570000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.63342960000</SimpleData>
+            <SimpleData name="Superficie">0.70000000000</SimpleData>
+            <SimpleData name="Situaci_1">Pol?gono</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.50220925000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.62806369000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P1-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/12/02</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">4.24415509259</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">19</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.6274266001001,-25.5020685006343,0
+                -55.6278401993293,-25.5026552992095,0
+                -55.6286550002107,-25.5023816999643,0
+                -55.6283467004423,-25.5017566999919,0
+                -55.6274266001001,-25.5020685006343,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Distrito_DR.5">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">4264290.00000000000</SimpleData>
+            <SimpleData name="cedula">4264290</SimpleData>
+            <SimpleData name="Cédula_1">4264290.00000000000</SimpleData>
+            <SimpleData name="N_">27.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">BASILIO  QUI?ONEZ MEDINA</SimpleData>
+            <SimpleData name="Sexo">Hombre</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 1</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG SAN JUAN YHOVY - CHEIRO ARA POTY</SimpleData>
+            <SimpleData name="Teléfono">0</SimpleData>
+            <SimpleData name="Vivienda_L">-25.49874980000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.65553230000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Pol?gono</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.49486007000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.66301644000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P1-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/11/30</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">6.19290509259</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">27</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.6635677641105,-25.495003248821,0
+                -55.6635719002524,-25.4949648007021,0
+                -55.663574397507,-25.4949496756252,0
+                -55.6636166997963,-25.4946080001188,0
+                -55.6636197997761,-25.4945454994135,0
+                -55.6635803762675,-25.4945440846519,0
+                -55.6634266000065,-25.4945822000545,0
+                -55.6633652295793,-25.4945363642065,0
+                -55.6625131417361,-25.4945057825148,0
+                -55.6624366309179,-25.4945084100136,0
+                -55.6624308059325,-25.494508611498,0
+                -55.6624298019321,-25.4945027913222,0
+                -55.6624228776832,-25.494502541265,0
+                -55.6624160995799,-25.4945022997637,0
+                -55.662454643644,-25.4946948925581,0
+                -55.6625109016223,-25.4949760021885,0
+                -55.6625683995265,-25.4952632997932,0
+                -55.6635476999243,-25.4951652995786,0
+                -55.6635677641105,-25.495003248821,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Distrito_DR.6">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">8421362.00000000000</SimpleData>
+            <SimpleData name="cedula">8421362</SimpleData>
+            <SimpleData name="Cédula_1">8421362.00000000000</SimpleData>
+            <SimpleData name="N_">430.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">LIZ MICAELA MARTINEZ PALACIO</SimpleData>
+            <SimpleData name="Sexo">Mujer</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 2</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG SAN JUAN YHOVY - CHEIRO ARA POTY</SimpleData>
+            <SimpleData name="Teléfono">0975493197</SimpleData>
+            <SimpleData name="Vivienda_L">-25.49491680000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.65785270000</SimpleData>
+            <SimpleData name="Superficie">0.80000000000</SimpleData>
+            <SimpleData name="Situaci_1">Pol?gono</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.49467889000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.65890615000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P1-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/12/01</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">5.14432870370</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">430</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.6593204013003,-25.4942688992168,0
+                -55.6591177006985,-25.4943759996827,0
+                -55.6588958008699,-25.4943560995504,0
+                -55.6586544004459,-25.4944015995597,0
+                -55.6585032999323,-25.4943128002695,0
+                -55.6583506002241,-25.4943267993981,0
+                -55.6583616996112,-25.4945816997352,0
+                -55.658387101071,-25.4948140006132,0
+                -55.6584184004131,-25.4950158999986,0
+                -55.6585070007252,-25.4951668993881,0
+                -55.6587051997659,-25.4951559988066,0
+                -55.6589250003086,-25.4951023007021,0
+                -55.65915019982,-25.4949751002432,0
+                -55.659334200743,-25.4947977996012,0
+                -55.6594634000435,-25.4946539997573,0
+                -55.6597017001718,-25.4943317002326,0
+                -55.6595224993061,-25.4943188004759,0
+                -55.6593204013003,-25.4942688992168,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="Distrito_DR.7">
+        <ExtendedData>
+          <SchemaData schemaUrl="#Distrito_DR.schema">
+            <SimpleData name="Cédula">6626830.00000000000</SimpleData>
+            <SimpleData name="cedula">6626830</SimpleData>
+            <SimpleData name="Cédula_1">6626830.00000000000</SimpleData>
+            <SimpleData name="N_">204.00000000000</SimpleData>
+            <SimpleData name="Nombres_y_">PABLO CENTURION MENDEZ</SimpleData>
+            <SimpleData name="Sexo">Hombre</SimpleData>
+            <SimpleData name="Cambio_de_">NO</SimpleData>
+            <SimpleData name="Titular_se">NO</SimpleData>
+            <SimpleData name="Situación">NO</SimpleData>
+            <SimpleData name="Comunidad">Ind?gena</SimpleData>
+            <SimpleData name="Modelo_imp">Modelo 3</SimpleData>
+            <SimpleData name="Departamen">CAAGUAZU</SimpleData>
+            <SimpleData name="Distrito">DR. J. EULOGIO ESTIGARRIBIA</SimpleData>
+            <SimpleData name="Localidad">COM INDIG SAN JUAN YHOVY - CHEIRO ARA POTY</SimpleData>
+            <SimpleData name="Teléfono">0975952169</SimpleData>
+            <SimpleData name="Vivienda_L">-25.49451160000</SimpleData>
+            <SimpleData name="Vivienda_1">-55.63386370000</SimpleData>
+            <SimpleData name="Superficie">1.00000000000</SimpleData>
+            <SimpleData name="Situaci_1">Par?metro</SimpleData>
+            <SimpleData name="Plantado">Si</SimpleData>
+            <SimpleData name="Parcela_La">-25.49429015000</SimpleData>
+            <SimpleData name="Parcela_Lo">-55.63048712000</SimpleData>
+            <SimpleData name="Grupo_Impl">G2</SimpleData>
+            <SimpleData name="Grupo_de_P">E-P4-XX-XX-XX</SimpleData>
+            <SimpleData name="Jornales">0.00000000000</SimpleData>
+            <SimpleData name="Monto">0.00000000000</SimpleData>
+            <SimpleData name="ETAPA_FAO">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Estado_del">Activo</SimpleData>
+            <SimpleData name="Empresa">Unique Wood Paraguay SA</SimpleData>
+            <SimpleData name="Lote">E</SimpleData>
+            <SimpleData name="Cantidad_d">-</SimpleData>
+            <SimpleData name="Monitorear">NO</SimpleData>
+            <SimpleData name="Fecha_de_M">-</SimpleData>
+            <SimpleData name="F__de_pren">-</SimpleData>
+            <SimpleData name="Estado_FAO">Monitorear</SimpleData>
+            <SimpleData name="Etapa_de_i">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Fecha_visi">2026/12/03</SimpleData>
+            <SimpleData name="Etapa_impl">Mantenimiento A?o 1.1</SimpleData>
+            <SimpleData name="Cumple_sup">SI</SimpleData>
+            <SimpleData name="Estado_mon">-</SimpleData>
+            <SimpleData name="Dias_trans">3.23724537037</SimpleData>
+            <SimpleData name="Prioridad">ALTA</SimpleData>
+            <SimpleData name="OBJECTID_1">204</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -55.6301907002062,-25.4939689004047,0
+                -55.6299229994452,-25.4939980005218,0
+                -55.629776800089,-25.4939834993448,0
+                -55.6297400002194,-25.4939867002119,0
+                -55.6297360005043,-25.4939763997425,0
+                -55.6297380004108,-25.4940281997953,0
+                -55.6297209001031,-25.4941153986555,0
+                -55.6297449996192,-25.4942493989179,0
+                -55.6296808991754,-25.4942971990907,0
+                -55.6296635013185,-25.4944371001711,0
+                -55.6296650007424,-25.4945095996015,0
+                -55.62967359937,-25.4945876991545,0
+                -55.6297449996034,-25.4947332992729,0
+                -55.6297994002152,-25.4947386001147,0
+                -55.6299000000734,-25.4947150005687,0
+                -55.6299902999815,-25.4947360002454,0
+                -55.6301549997857,-25.4947499996068,0
+                -55.6301455998332,-25.4946905994652,0
+                -55.6301676998307,-25.494778500439,0
+                -55.6302281998219,-25.4946730000533,0
+                -55.630302200193,-25.4945205005482,0
+                -55.6304055005521,-25.4947088005277,0
+                -55.6303580000127,-25.4947314003091,0
+                -55.6304651998747,-25.4946888987179,0
+                -55.6305124997104,-25.4947161994932,0
+                -55.6306337992902,-25.4945647004195,0
+                -55.6307510009247,-25.4946555000957,0
+                -55.6307792996407,-25.4945515993554,0
+                -55.6308972004919,-25.4945170000898,0
+                -55.6309749996387,-25.494438100071,0
+                -55.6310492011617,-25.4945102001882,0
+                -55.6310627993353,-25.4944448995416,0
+                -55.6311035997958,-25.4945197991635,0
+                -55.6312302009179,-25.4945364997273,0
+                -55.6313569004695,-25.4945467996437,0
+                -55.631347899587,-25.4945214005331,0
+                -55.6313559012957,-25.4942829987841,0
+                -55.631326300068,-25.4941464996578,0
+                -55.6313271000514,-25.4939470985396,0
+                -55.6313416003898,-25.4939140997826,0
+                -55.6313083001442,-25.4938750001149,0
+                -55.6312635000167,-25.4938710002214,0
+                -55.6310598001175,-25.4939168000394,0
+                -55.6308959998723,-25.4939176996085,0
+                -55.6307024999797,-25.4939181004672,0
+                -55.6304828993719,-25.4939247003052,0
+                -55.6303534995804,-25.4939308999449,0
+                -55.6301907002062,-25.4939689004047,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Document>
+  </Document>
+</kml>
